@@ -1,0 +1,9 @@
+/venv/
+venv/
+__pycache__/
+*.pyc
+
+tmp/
+frontend/node_modules/
+frontend/dist/
+frontend/.next/
